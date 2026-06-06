@@ -10,7 +10,7 @@ docker compose logs --tail=200 printbuddy
 ## Verify the image and compose source
 
 ```bash
-grep -E 'image:|vmhomelab|maziggy|bambuddy' docker-compose.yml
+grep -E 'image:|vmhomelab|printbuddy' docker-compose.yml
 ```
 
 Expected Printbuddy image:
