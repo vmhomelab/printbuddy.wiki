@@ -25,9 +25,6 @@ or, for development testing:
 ghcr.io/vmhomelab/printbuddy:dev
 ```
 
-If you see `ghcr.io/maziggy/bambuddy` or a raw compose URL under `maziggy/bambuddy`, refresh your compose file from the Printbuddy repo.
-
-## Network mode
 
 On Linux, `network_mode: host` is recommended for printer discovery, camera access, and virtual-printer workflows.
 
