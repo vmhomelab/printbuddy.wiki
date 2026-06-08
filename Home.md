@@ -7,6 +7,7 @@ Printbuddy is a self-hosted print archive and management dashboard for **Bambu L
 ## Quick links
 
 - [Installation](Installation)
+- [Windows Installer](Windows-Installer)
 - [Docker Compose](Docker-Compose)
 - [Updating](Updating)
 - [Virtual Printer](Virtual-Printer)
