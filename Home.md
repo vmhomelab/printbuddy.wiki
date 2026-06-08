@@ -10,6 +10,8 @@ Printbuddy is a self-hosted print archive and management dashboard for **Bambu L
 - [Docker Compose](Docker-Compose)
 - [Updating](Updating)
 - [Virtual Printer](Virtual-Printer)
+- [Home Assistant Add-on](Home-Assistant-Add-on)
+- [Home Assistant Integration](Home-Assistant-Integration)
 - [Development Builds](Development-Builds)
 - [Troubleshooting](Troubleshooting)
 
