@@ -16,13 +16,13 @@ grep -E 'image:|vmhomelab|printbuddy' docker-compose.yml
 Expected Printbuddy image:
 
 ```text
-ghcr.io/vmhomelab/printbuddy:latest
+docker.io/vmhomelabde/printbuddy:latest
 ```
 
 or, for development testing:
 
 ```text
-ghcr.io/vmhomelab/printbuddy:dev
+docker.io/vmhomelabde/printbuddy:dev
 ```
 
 
@@ -34,7 +34,7 @@ On Docker Desktop, use explicit port mappings instead because host networking is
 
 ```bash
 # Pull latest stable image
-docker pull ghcr.io/vmhomelab/printbuddy:latest
+docker pull docker.io/vmhomelabde/printbuddy:latest
 
 # Restart after config changes
 docker compose up -d

@@ -42,7 +42,7 @@ On Linux, the default compose file uses host networking:
 ```yaml
 services:
   printbuddy:
-    image: ghcr.io/vmhomelab/printbuddy:latest
+    image: docker.io/vmhomelabde/printbuddy:latest
     network_mode: host
     cap_add:
       - NET_BIND_SERVICE

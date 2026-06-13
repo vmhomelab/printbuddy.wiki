@@ -7,7 +7,7 @@
 Make sure your compose file points to the Printbuddy image:
 
 ```yaml
-image: ghcr.io/vmhomelab/printbuddy:latest
+image: docker.io/vmhomelabde/printbuddy:latest
 ```
 
 Then pull and restart:
@@ -20,7 +20,7 @@ docker compose up -d
 For the development/test channel, use:
 
 ```yaml
-image: ghcr.io/vmhomelab/printbuddy:dev
+image: docker.io/vmhomelabde/printbuddy:dev
 ```
 
 ## Refresh an old compose file

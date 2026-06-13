@@ -14,7 +14,7 @@ docker compose up -d
 ```yaml
 services:
   printbuddy:
-    image: ghcr.io/vmhomelab/printbuddy:latest
+    image: docker.io/vmhomelabde/printbuddy:latest
     container_name: printbuddy
     network_mode: host
     environment:
@@ -34,8 +34,8 @@ volumes:
 
 ## Image tags
 
-- Stable: `ghcr.io/vmhomelab/printbuddy:latest`
-- Development/testing: `ghcr.io/vmhomelab/printbuddy:dev`
+- Stable: `docker.io/vmhomelabde/printbuddy:latest`
+- Development/testing: `docker.io/vmhomelabde/printbuddy:dev`
 
 ## Important rebrand note
 
@@ -48,7 +48,7 @@ grep -E 'maziggy|bambuddy|ghcr.io/.*/bambuddy' docker-compose.yml || true
 Replace old references with:
 
 ```yaml
-image: ghcr.io/vmhomelab/printbuddy:latest
+image: docker.io/vmhomelabde/printbuddy:latest
 ```
 
 and refresh from:

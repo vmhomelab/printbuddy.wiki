@@ -5,13 +5,13 @@ Development builds are published from the `dev` branch.
 ## Docker image
 
 ```bash
-docker pull ghcr.io/vmhomelab/printbuddy:dev
+docker pull docker.io/vmhomelabde/printbuddy:dev
 ```
 
 Use this tag in compose when you explicitly want to test current development work:
 
 ```yaml
-image: ghcr.io/vmhomelab/printbuddy:dev
+image: docker.io/vmhomelabde/printbuddy:dev
 ```
 
 ## Build directly from the dev branch
