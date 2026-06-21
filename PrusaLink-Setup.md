@@ -32,4 +32,6 @@ http://<printer-ip>:8087/
 
 ## Notes
 
-PrusaLink is not Moonraker. Printbuddy must use PrusaLink-specific HTTP endpoints for controls and job actions instead of Moonraker G-code transport.
+PrusaLink is not Moonraker. Printbuddy must use PrusaLink-specific HTTP endpoints for job/status actions instead of Moonraker G-code transport.
+
+Manual controls through the PrusaLink API are currently not supported. This is a limitation of the modern PrusaLink API: it does not expose the same real-time movement, extrusion, temperature-target, or G-code-control endpoints that Moonraker/Klipper provides.
