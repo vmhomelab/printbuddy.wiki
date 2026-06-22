@@ -52,6 +52,18 @@ Typical requirements:
 - PrusaLink username/password or API secret as required by your printer.
 - Optional camera URL if your camera is not exposed through the same interface.
 
+Current capabilities:
+
+- Status/job polling through PrusaLink HTTP endpoints.
+- Uploading sliced `.gcode` and `.bgcode` files to the printer's USB storage.
+- Deleting files from the printer's USB storage.
+- Starting already uploaded files through PrusaLink when the printer accepts the request.
+- Pause, resume, and cancel job actions where the printer exposes a current job ID.
+
+For modern PrusaLink printers such as the CORE One, file operations use USB storage paths such as `/api/v1/files/usb/<file-name>.gcode`. These are not Bambu FTP paths and not Moonraker `gcodes` paths.
+
+PrusaLink does not currently provide Printbuddy with the same manual movement, extrusion, temperature-target, or raw G-code control surface that Moonraker/Klipper exposes, so those manual controls stay hidden for PrusaLink printers.
+
 ### Prusa Connect
 
 Use Prusa Connect when connecting through the Prusa Connect Mobile API instead of local PrusaLink.
