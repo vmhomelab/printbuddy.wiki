@@ -37,6 +37,12 @@ volumes:
 - Stable: `docker.io/vmhomelabde/printbuddy:latest`
 - Development/testing: `docker.io/vmhomelabde/printbuddy:dev`
 
+## Optional self-update sidecar
+
+Docker Compose installs can expose an **Update now** button in Printbuddy by adding the optional [self-update sidecar](Self-Update-Sidecar). The sidecar is the only container with Docker socket access; the main Printbuddy app only talks to the sidecar over a token-protected local API.
+
+Use this only on hosts where Printbuddy administrators are trusted to update/restart the configured Printbuddy service.
+
 ## Important rebrand note
 
 If you copied an older compose file from before the Printbuddy fork was restored, check it before starting containers:

@@ -41,6 +41,7 @@ Printbuddy is a self-hosted print archive and management dashboard for **Bambu L
 ### Maintenance
 
 - [Updating Printbuddy](Updating)
+- [Self-update sidecar](Self-Update-Sidecar)
 - [Backups & Restore](Backups-Restore)
 - [Logs](Logs)
 - [Migration from Bambuddy](Migration-from-Bambuddy)

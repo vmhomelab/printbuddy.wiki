@@ -17,6 +17,8 @@ docker compose pull
 docker compose up -d
 ```
 
+If you want Printbuddy administrators to trigger this from the web UI, configure the optional [self-update sidecar](Self-Update-Sidecar). The main Printbuddy container does not receive Docker socket access; only the updater sidecar can call Docker Compose.
+
 For the development/test channel, use:
 
 ```yaml
