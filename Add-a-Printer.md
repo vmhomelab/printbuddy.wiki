@@ -39,10 +39,15 @@ Use for local PrusaLink printers.
 Fields you normally need:
 
 - Name.
+- Printer type: **Prusa**.
+- Prusa connection: local **PrusaLink**.
 - IP address / hostname.
-- API URL: usually `http://<printer-ip>/`.
+- API URL: usually `http://<printer-ip>/`; preserve custom ports such as `http://<printer-ip>:8087/`.
 - PrusaLink secret/password.
+- Model: choose the real printer model, such as **Prusa CORE One**, **MK4**, **MK4S**, or **XL**.
 - Camera URL if configured separately.
+
+Printbuddy may probe multiple PrusaLink API/authentication modes during connection testing. Modern printers commonly use Digest authentication against `/api/v1`; some compatibility or older setups may use Basic/API-key style credentials or legacy `X-API-Key` endpoints.
 
 ## Prusa Connect
 
@@ -51,9 +56,14 @@ Use for Prusa Connect cloud/mobile API support.
 Fields you normally need:
 
 - Name.
+- Printer type: **Prusa**.
+- Prusa connection: **Prusa Connect**.
 - Prusa Connect printer UUID.
 - Token.
+- Model: choose the real printer model when possible.
 - API URL: defaults to `https://connect-mobile-api.prusa3d.com`.
+
+Prusa Connect is not the same as local PrusaLink. Cloud file workflows are more limited than local printer APIs.
 
 ## After adding
 

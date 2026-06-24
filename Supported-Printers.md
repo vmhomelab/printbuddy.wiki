@@ -56,13 +56,18 @@ Current capabilities:
 
 - Status/job polling through PrusaLink HTTP endpoints.
 - Uploading sliced `.gcode` and `.bgcode` files to the printer's USB storage.
-- Deleting files from the printer's USB storage.
+- Listing and deleting files from the printer's USB storage.
 - Starting already uploaded files through PrusaLink when the printer accepts the request.
 - Pause, resume, and cancel job actions where the printer exposes a current job ID.
 
 For modern PrusaLink printers such as the CORE One, file operations use USB storage paths such as `/api/v1/files/usb/<file-name>.gcode`. These are not Bambu FTP paths and not Moonraker `gcodes` paths.
 
-PrusaLink does not currently provide Printbuddy with the same manual movement, extrusion, temperature-target, or raw G-code control surface that Moonraker/Klipper exposes, so those manual controls stay hidden for PrusaLink printers.
+Current PrusaLink limitations:
+
+- PrusaLink USB file download is not currently implemented in Printbuddy, so the File Manager download action is hidden for Prusa printers.
+- Bambu-style print speed control is hidden for Prusa printers.
+- Manual movement, extrusion, temperature-target, raw G-code, and Moonraker-style control panels are hidden for Prusa printers.
+- Queue/re-slice actions are not shown in the Prusa printer File Manager for files that are already on USB storage.
 
 ### Prusa Connect
 
@@ -73,6 +78,8 @@ Typical requirements:
 - Prusa Connect printer UUID.
 - Prusa Connect token.
 - API base URL defaults to `https://connect-mobile-api.prusa3d.com`.
+
+Prusa Connect support is intentionally separate from local PrusaLink support. Cloud file workflows are more limited than local printer APIs and should not be assumed to match PrusaLink USB-file behavior.
 
 ## Capability differences
 
