@@ -26,6 +26,7 @@
 - [Dashboard](Dashboard)
 - [Print Archive](Print-Archive)
 - [Printer Management](Printer-Management)
+- [Inventory & Spool Creation](Inventory-Spool-Creation)
 - [Virtual Printer](Virtual-Printer)
 - [Queue / Review / Proxy Modes](Queue-Review-Proxy-Modes)
 - [Backups](Backups)
