@@ -27,6 +27,7 @@
 - [Print Archive](Print-Archive)
 - [Printer Management](Printer-Management)
 - [Inventory & Spool Creation](Inventory-Spool-Creation)
+- [Filename-Based Spool Tracking](Filename-Based-Spool-Tracking)
 - [Virtual Printer](Virtual-Printer)
 - [Queue / Review / Proxy Modes](Queue-Review-Proxy-Modes)
 - [Backups](Backups)
