@@ -4,6 +4,8 @@ Printbuddy is a self-hosted 3D printer management and print-archive dashboard.
 
 The goal is simple: one clean web interface for different printer ecosystems instead of one tool for Bambu, another for Klipper, and another for Prusa.
 
+A public demo is available at [demo.printbuddy.tech](https://demo.printbuddy.tech/).
+
 ## What Printbuddy does
 
 - Shows multiple printers in one dashboard.
