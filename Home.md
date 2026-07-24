@@ -21,25 +21,25 @@ It brings **Bambu Lab**, **Klipper / Moonraker**, and **PrusaLink** style workfl
 
 The printer dashboard gives you the operational view first: current jobs, progress, ETA, temperatures, connectivity, smart-plug state, loaded spool assignment, and printer actions.
 
-![Printbuddy printer fleet dashboard](images/home/printers-dashboard.png)
+[![Printbuddy printer fleet dashboard](images/home/printers-dashboard.png)](images/home/printers-dashboard.png)
 
 ### Filament and spool inventory
 
 The filament page tracks material, brand, color, remaining weight, spool location, loaded state, low-stock indicators, and label printing.
 
-![Printbuddy spool inventory](images/home/spool-inventory.png)
+[![Printbuddy spool inventory](images/home/spool-inventory.png)](images/home/spool-inventory.png)
 
 ### Print archive
 
 The archive keeps previous prints searchable and reusable with model previews, printer/material filters, favorites, duplicate handling, reprint buttons, and schedule actions.
 
-![Printbuddy print archive](images/home/print-archive.png)
+[![Printbuddy print archive](images/home/print-archive.png)](images/home/print-archive.png)
 
 ### Statistics
 
 Statistics turn the archive into useful feedback: total print time, filament consumption, failure rate, time accuracy, activity heatmaps, printer records, and cost tracking.
 
-![Printbuddy statistics dashboard](images/home/statistics.png)
+[![Printbuddy statistics dashboard](images/home/statistics.png)](images/home/statistics.png)
 
 ## Who Printbuddy is for
 
