@@ -26,6 +26,7 @@
 - [Dashboard](Dashboard)
 - [Print Archive](Print-Archive)
 - [Printer Management](Printer-Management)
+- [Farm Command Center](Farm Command Center)
 - [Inventory & Spool Creation](Inventory-Spool-Creation)
 - [Filename-Based Spool Tracking](Filename-Based-Spool-Tracking)
 - [Virtual Printer](Virtual-Printer)
