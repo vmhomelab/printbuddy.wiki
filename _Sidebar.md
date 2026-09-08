@@ -27,6 +27,7 @@
 - [Print Archive](Print-Archive)
 - [Printer Management](Printer-Management)
 - [Farm Command Center](Farm-Command-Center)
+- [Notify integration with Live Activities](Notify-Integration-with-Live-Activities)
 - [Inventory & Spool Creation](Inventory-Spool-Creation)
 - [Filename-Based Spool Tracking](Filename-Based-Spool-Tracking)
 - [Virtual Printer](Virtual-Printer)

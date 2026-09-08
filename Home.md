@@ -56,6 +56,19 @@ It is especially at home in a homelab setup: Docker, reverse proxy, Home Assista
 - [Docker Compose](Docker-Compose)
 - [Home Assistant Add-on](Home-Assistant-Add-on)
 
+## Features
+
+- [Dashboard](Dashboard)
+- [Print Archive](Print-Archive)
+- [Printer Management](Printer-Management)
+- [Farm Command Center](Farm-Command-Center)
+- [Notify integration with Live Activities](Notify-Integration-with-Live-Activities)
+- [Inventory & Spool Creation](Inventory-Spool-Creation)
+- [Filename-Based Spool Tracking](Filename-Based-Spool-Tracking)
+- [Virtual Printer](Virtual-Printer)
+- [Queue / Review / Proxy Modes](Queue-Review-Proxy-Modes)
+- [Backups](Backups)
+
 ## Correct project references
 
 Use the Printbuddy fork/repository and image names:
