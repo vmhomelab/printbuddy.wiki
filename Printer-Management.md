@@ -21,6 +21,10 @@ Examples:
 - PrusaLink uses the local HTTP API and Prusa credentials/secret.
 - Prusa Connect uses UUID/token/API base information.
 
+## Print-safety warning
+
+Printbuddy can warn before starting a job when no spool is assigned to the printer. Use the setting to keep a deliberate confirmation in workflows where material tracking matters; disable it only when spool assignment is intentionally managed outside Printbuddy.
+
 ## Safe editing rule
 
 Change one thing at a time and verify the printer after saving. If a printer stops updating, revert the last changed URL/token/provider field first.

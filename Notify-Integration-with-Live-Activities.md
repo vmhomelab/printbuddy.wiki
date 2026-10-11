@@ -65,16 +65,24 @@ Fill in:
 | Field | Required | Notes |
 |---|---:|---|
 | Name | Yes | A readable name, for example `iPhone Notify`. |
-| Device ID | Yes | The Notify device ID. |
-| Device Token | Yes | The Notify device token. Keep this private. |
+| Device recipients | Yes | Add one or more Notify device ID/token pairs. Each enabled recipient receives the provider's selected events. Keep every token private. |
 | Gateway URL | No | Defaults to `https://push.getnotifyapp.com`. |
 | Live Activities | No | Set to `Enabled` if you want Lock Screen / Dynamic Island tracking. |
+| Live Activity action button | No | Optional public `https://` URL opened from the tile. Notify does not accept custom URL schemes. |
 | Dynamic Island Display | No | Choose whether the compact display prefers progress/layer or time remaining. |
 | Advanced Options: Use native countdown on tile | No | Optional. Can make the tile look busier depending on print duration. |
 | Live Activity Keepalive Seconds | No | Default is `60`. Controls reconciliation/update pacing. |
 | Keep Final Tile Seconds | No | Default is `300`. Controls how long the final state remains after ending. |
 
 After saving, use the provider test action to confirm that normal Notify delivery works before relying on Live Activities.
+
+---
+
+## Multiple recipients and action buttons
+
+A Notify provider can contain multiple enabled device recipients. Normal Notify pushes and Live Activities are delivered independently to each recipient, so one provider can cover a personal phone, a shared workshop device, or another approved audience.
+
+For Live Activities, you can optionally configure an action button. Its destination must be a publicly reachable `https://` URL, such as a Printbuddy page behind your normal reverse proxy or a supported Notify/Bamfleet link. Custom schemes such as `printbuddy://` are rejected by Notify and can prevent Live Activity lifecycle requests from succeeding.
 
 ---
 

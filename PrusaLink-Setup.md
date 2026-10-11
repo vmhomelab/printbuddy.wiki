@@ -46,6 +46,7 @@ Supported today:
 - Connection testing against the local PrusaLink API.
 - Reading printer status, job state, progress, temperatures, and current filename where the printer exposes them.
 - Uploading ready-to-print `.gcode` and `.bgcode` files to the printer's USB storage.
+- Uploading `.bbf` firmware packages to compatible printer storage. Firmware installation remains a deliberate printer-side action.
 - Listing files reported by the PrusaLink file API.
 - Deleting files from the printer's USB storage through the same PrusaLink file API.
 - Starting already uploaded files through the PrusaLink file endpoint when the printer accepts the request.

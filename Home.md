@@ -60,6 +60,8 @@ It is especially at home in a homelab setup: Docker, reverse proxy, Home Assista
 
 - [Dashboard](Dashboard)
 - [Print Archive](Print-Archive)
+- [MakerWorld Import](MakerWorld-Import)
+- [Orca Cloud Profiles](Orca-Cloud-Profiles)
 - [Printer Management](Printer-Management)
 - [Farm Command Center](Farm-Command-Center)
 - [Notify integration with Live Activities](Notify-Integration-with-Live-Activities)
